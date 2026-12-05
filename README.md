@@ -13,6 +13,14 @@ analiza avistamientos reales desde la API abierta de **GBIF** (*Global
 Biodiversity Information Facility*) para identificar dónde falta cobertura de
 monitoreo y priorizar los esfuerzos de conservación.
 
+## Objetivos
+
+- **General:** Auditar la cobertura de monitoreo de ocho especies de fauna amenazada en Panamá (2000–2025) mediante análisis de cuota relativa e inteligencia artificial para priorizar zonas con pérdida de reporte.
+- **Específicos:**
+  - Descargar, limpiar y geolocalizar registros históricos de GBIF junto con límites administrativos provinciales/comarcales.
+  - Detectar anomalías interanuales y tendencias temporales sin el sesgo del crecimiento global de ciencia ciudadana.
+  - Clasificar las provincias y comarcas por prioridad de monitoreo y cobertura en un tablero interactivo.
+
 ## Especies monitoreadas
 
 | Nombre común            | Nombre científico          |
@@ -162,6 +170,9 @@ python avistamientos_fauna_panama.py
   `registros_por_provincia.png`, `registros_por_tipo.png`,
   `provincia_por_anio.png`, `cambio_cuota_provincias.png`,
   `grupos_ia_provincias.png`, `tabla_prioridad_monitoreo.png`.
+  
+### Hallazgos principales
+El análisis muestra una fuerte concentración geográfica y taxonómica: **Chiriquí** reúne cerca del 66% de los registros nacionales y dos especies (**Quetzal Resplandeciente** y **Águila Harpía**) concentran alrededor del 92%. El modelo clasifica en prioridad **ALTA** a provincias como **Panamá Oeste** (93 registros históricos pero ninguno en los últimos 5 años) y marca como **ZONA CIEGA** o **DATOS INSUFICIENTES** a las comarcas con escaso o nulo muestreo en GBIF.
 
 ## Limitaciones
 
