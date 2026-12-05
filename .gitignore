@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+
+# Streamlit
+.streamlit/
+
+# Pruebas y editores
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+
+# Salidas generadas (se conserva la caché de GBIF)
+*.log
+resultados_gbif/*
+!resultados_gbif/datos_gbif_guardados.csv
